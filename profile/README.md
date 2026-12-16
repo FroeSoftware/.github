@@ -1,6 +1,5 @@
 # froe
 
-Free software.
 - Website: https://froesoftware.github.io/froe.github.io/
 
 ## Projects
