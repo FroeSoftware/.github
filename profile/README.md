@@ -8,4 +8,4 @@
 
 ## How froe software gets built
 
-froe software is built using AI Agents. [Muse](https://muse.ai), [Antigravity](https://antigravity.google/).
+this software is built with AI Agents. Mainly [Muse](https://muse.ai) &  [Antigravity](https://antigravity.google/).
